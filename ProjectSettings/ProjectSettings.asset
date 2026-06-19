@@ -1,0 +1,238 @@
+%YAML 1.1
+%TAG ! tag:yaml.org,2002:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 22
+  productName: Knife Clash
+  productVersion: 1.0.0
+  companyName: Knife Clash
+  cloudEnabled: 0
+  defaultScreenWidth: 1080
+  defaultScreenHeight: 1920
+  defaultScreenWidthWeb: 960
+  defaultScreenHeightWeb: 600
+  m_StereoRenderingPath: 0
+  m_ActiveColorSpace: 1
+  m_MTRendering: 1
+  mipStripping: 0
+  numberOfMipsStripped: 0
+  m_StackTraceTypes: 010000000100000001000000010000000100000001000000
+  iosShowActivityIndicatorOnLoading: -1
+  androidShowActivityIndicatorOnLoading: -1
+  iosAppInBackgroundBehavior: 0
+  displayResolutionDialog: 1
+  iosUseCustomAppBackgroundBehavior: 0
+  iosAllowHTTPDownload: 1
+  allowHTTPWhenSSLIsNotAvailable: 0
+  iosCameraUsageDescription: 
+  iosLocationUsageDescription: 
+  androidMinifyRelease: 0
+  androidMinifyDebug: 0
+  androidValidateAppBundleSize: 1
+  androidAppBundleSizeToValidate: 150
+  m_BuildTargetIcons: []
+  m_BuildTargetPlatformIcons: []
+  m_BuildTargetBatching:
+  - m_BuildTarget: Standalone
+    m_StaticBatching: 1
+    m_DynamicBatching: 0
+  - m_BuildTarget: WebGL
+    m_StaticBatching: 0
+    m_DynamicBatching: 0
+  m_BuildTargetGraphicsJobs:
+  - m_BuildTarget: MacStandaloneSupport
+    m_GraphicsJobs: 0
+  - m_BuildTarget: Switch
+    m_GraphicsJobs: 0
+  - m_BuildTarget: MetroSupport
+    m_GraphicsJobs: 0
+  - m_BuildTarget: AppleTVSupport
+    m_GraphicsJobs: 0
+  - m_BuildTarget: BlackBerrySupport
+    m_GraphicsJobs: 0
+  - m_BuildTarget: AndroidPlayer
+    m_GraphicsJobs: 0
+  - m_BuildTarget: WebGLSupport
+    m_GraphicsJobs: 0
+  m_BuildTargetVRSettings: []
+  openGLRequireES31: 0
+  openGLRequireES31AEP: 0
+  openGLRequireES32: 0
+  m_TemplateCustomTags: {}
+  mobileMTRendering:
+    Android: 1
+    iPhone: 1
+    tvOS: 1
+  m_BuildTargetGroupLighting:
+  - m_BuildTarget: Standalone
+    m_EnlightenSceneMapping: 1
+    m_EnlightenRealtimeGI: 0
+  - m_BuildTarget: Android
+    m_EnlightenSceneMapping: 0
+    m_EnlightenRealtimeGI: 0
+  - m_BuildTarget: WebGL
+    m_EnlightenSceneMapping: 0
+    m_EnlightenRealtimeGI: 0
+  m_BuildTargetGroupShaderSettings: []
+  playModeTestRunnerEnabled: 0
+  runPlayModeTestAsEditModeTest: 0
+  actionOnDotNetUnhandledException: 1
+  enableRationalSorting: 1
+  waitForPlayerConnection: 1
+  gcIncremental: 0
+  gcMaxTimeSlice: 3
+  m_EditorHasProVersion: 0
+  m_EditorHasFreeLicense: 0
+  showUnitySplashScreen: 1
+  m_SplashScreenStyle: 1
+  m_HideSplashScreen: 0
+  m_SplashScreenAnimation: 1
+  m_SplashScreenAnimationSpeed: 1
+  m_SplashScreenLogoStyle: 1
+  m_SplashScreenDrawMode: 0
+  m_SplashScreenBackgroundAnimationSpeed: 1
+  m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
+  m_SplashScreenLogoPNG: {fileID: 0}
+  m_SplashScreenBackgroundPNG: {fileID: 0}
+  m_SplashScreenBlueSourceColor: {r: 0, g: 0.46666667, b: 1, a: 1}
+  m_SplashScreenGreySourceColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_SplashScreenTriangleSourceColor: {r: 1, g: 0.5, b: 0, a: 1}
+  m_SplashScreenDocumentationURL: 
+  m_SplashScreenFallbackLogo: {fileID: 0}
+  textureOnGPU: 1
+  gpuSkinning: 1
+  graphicsJobs: 0
+  onDemandRendering: 0
+  colorSpace: 1
+  vrUsage: []
+  machineHeadless: 0
+  forceSingleInstance: 0
+  resizableWindow: 0
+  useMacAppMoveAssistant: 0
+  submittedToAppStore: 0
+  usePlayerLog: 1
+  clipMouseWhenPlayInEditMode: 1
+  defaultIsNativeResolution: 1
+  logObjCUncaughtExceptions: 1
+  enableCrashReportAPI: 0
+  manualCcplPath: 
+  manualRsaPublicKeyPath: 
+  manualNetworkInterfacePrefixLength: -1
+  clonedCorePackages: []
+  ensureMatLoadedOnPlay: 1
+  metroEnableIndependentInputSource: 0
+  metroEnableLowLatencyPresentationQueue: 1
+  wsaMaxScreenWidth: 0
+  wsaMaxScreenHeight: 0
+  wsaFullscreenMode: 1
+  wsaFullscreenModeTarget: 0
+  disableDepthAndStencilBuffers: 0
+  disableVideoPlayer: 0
+  forceSinglePassStereoRendering: 0
+  useHDRDisplay: 0
+  m_ColorGamuts: 00000000
+  targetPixelDensity: 30
+  resolutionScalingMode: 0
+  resetResolutionOnWindowResize: 0
+  androidSplashScreenScale: 0
+  androidScreenMatchMode: 1
+  androidMinAspectRatio: 1
+  androidMaxAspectRatio: 2.1
+  androidTargetDevice: 0
+  androidSupportedAspectRatio: 1
+  androidMaxrxVersion: 
+  androidMinrxVersion: 
+  androidVideoTemporalDithering: 0
+  androidScrollThroughEvents: 0
+  androidUseSwappy: 1
+  androidBlitType: 0
+  androidResolutionScalingMode: 0
+  androidDynamicCpuLevel: -1
+  androidDynamicGpuLevel: -1
+  androidLoadingProgressStyle: 1
+  androidShowUnitySplashScreen: 1
+  androidShowUnitySplashScreenLogoPNG: 0
+  androidShowUnitySplashScreenAnimation: 1
+  androidSplashScreenAnimationSpeed: 1
+  androidSplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
+  androidSplashScreenBackgroundLandscapePNG: {fileID: 0}
+  androidSplashScreenBackgroundPortraitPNG: {fileID: 0}
+  androidSplashScreenLogoPNG: {fileID: 0}
+  androidSplashScreenRenderingMode: 0
+  androidUseSwappyDefaultLibraryChooser: 1
+  androidKeystoreName: 
+  androidKeystorePass: 
+  androidKeyaliasName: 
+  androidKeyaliasPass: 
+  androidKeyStoreType: 0
+  androidKeyStoreFile: 
+  androidKeyStorePass: 
+  androidKeyAliasName: 
+  androidKeyAliasPass: 
+  androidKeyStoreType: 0
+  androidBundleVersionCode: 1
+  androidMinSdkVersion: 21
+  androidTargetSdkVersion: 34
+  androidPreferredInstallLocation: 1
+  aotOptions: 
+  stripEngineCode: 1
+  iPhoneStrippingLevel: 0
+  iPhoneScriptCallOptimization: 0
+  iPhoneStackTraceLogType: 0
+  ForceInternetPermission: 0
+  ForceSDCardPermission: 0
+  CreateWallpaper: 0
+  APKExpansionFiles: 0
+  keepLoadedShadersAlive: 0
+  StripUnusedMeshComponents: 1
+  VertexChannelStripSettings:
+    serializedVersion: 2
+    m_Channels: []
+    m_Tangents: 1
+    m_Normals: 1
+    m_TexCoords0: 1
+    m_TexCoords1: 0
+    m_TexCoords2: 0
+    m_TexCoords3: 0
+    m_Tangents: 0
+    m_SkinWeights: 0
+    m_WeightBlendShape: 0
+    m_NormalizedBlendShapeWeights: 0
+  iPhoneSdkVersion: 0
+  iPhoneOSMinimumVersion: 11
+  iPhoneOSTargetVersion: 13
+  tvOSSdkVersion: 0
+  tvOSMinimumVersion: 11
+  tvOSTargetVersion: 13
+  uIPrerenderedIcon: 0
+  uIRequiresPersistentWiFi: 0
+  uIRequiresFullScreen: 1
+  uIStatusBarHidden: 1
+  uIExitOnSuspend: 0
+  uIStatusBarStyle: 0
+  iPhoneBuildNumber: 
+  iPhoneMainStoryboardFile: 
+  iPhoneMainStoryboardFile~ipad: 
+  iPhoneLaunchScreenType: 0
+  iPhoneLaunchScreeniPadType: 0
+  iPhoneLaunchScreenCustomXibPath: 
+  iPhoneLaunchScreeniPadCustomXibPath: 
+  iPhoneLaunchScreeniPadSize: 0
+  iPhoneLaunchScreeniPhoneSize: 0
+  iPhoneLaunchScreenType: 0
+  iPhoneLaunchScreeniPadType: 0
+  iPhoneLaunchScreenCustomXibPath: 
+  iPhoneLaunchScreeniPadCustomXibPath: 
+  iPhoneLaunchScreeniPadSize: 0
+  iPhoneLaunchScreeniPhoneSize: 0
+  appleDeveloperTeamID: 
+  iOSManualSigningProvisioningProfileID: 
+  iOSManualSigningProvisioningProfileInUse: 0
+  iOSManualSigningTeamID: 
+  iOSSigningOnExport: 0
+  fsStrikethrough: 0
+  fsHighlightColor: {r: 1, g: 1, b: 1, a: 1}
+  fsHoverColor: {r: 0.4, g: 0.4, b: 0.4, a: 1}
+  fsIsActiveColor: {r: 1, g: 0, b: 0, a: 1}
+  machineHeadless: 0
